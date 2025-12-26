@@ -2,5 +2,10 @@
     ViewData["Title"] = "Privacy Policy";
 }
 <h1>@ViewData["Title"]</h1>
-
+<h1>@ViewBag.User1</h1>
+<h1>@ViewData["User2"]</h1>
+<h1>@TempData["User3"]</h1>
+<h1>@Context.Session.GetString("User4")</h1>
+@model string
+<h1>@Model</h1>
 <p>Use this page to detail your site's privacy policy.</p>

@@ -20,7 +20,13 @@ namespace WebApplication2.Controllers
 
         public IActionResult Privacy()
         {
-            return View();
+
+            ViewBag.user1 = "张三";
+            ViewData["user2"] = "李四";
+            TempData["user3"] = "王五";
+            HttpContext.Session.SetString("user4", "赵六");
+            object user5 = "田七";
+            return View(user5);
         }
 
         [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
